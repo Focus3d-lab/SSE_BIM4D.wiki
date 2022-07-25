@@ -35,7 +35,7 @@ Build Target Platform은 Windows Desktop이며 Target Resolution은 1920X1080 �
 
 ###  실행 프로세스
 본 프로그램의 전반적인 실행 프로세스는 다음과 같습니다.
-```
+
 1. 사용자 계정 로그인   
     -클라우드 서버에 등록된 계정으로 로그인을 진행합니다.
 
@@ -55,4 +55,3 @@ Build Target Platform은 Windows Desktop이며 Target Resolution은 1920X1080 �
 
 4. 콘텐츠 실행   
     -안전교육 콘텐츠를 실행하고 이후 교육 이수자에 대한 정보를 등록합니다.   
-```
