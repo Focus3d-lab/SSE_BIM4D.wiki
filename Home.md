@@ -33,7 +33,7 @@ Build Target Platform은 Windows Desktop이며 Target Resolution은 1920X1080 �
     > 안전교육에 필요한 데이터와 기능들을 담당하며, 향후 추가 예정입니다.
 
 
-###  실행 프로세스
+###  | 실행 프로세스
 본 프로그램의 전반적인 실행 프로세스는 다음과 같습니다.
 
 1. 사용자 계정 로그인   
